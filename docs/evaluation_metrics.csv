@@ -1,0 +1,5 @@
+timestamp,test_rows,modelo,accuracy,f1,weighted_precision,weighted_recall,tiempo_inferencia_seg
+2026-12-01 18:36:21,314632,decision_tree,0.4686,0.4445,0.4535,0.4686,0.9
+2026-12-01 18:36:21,314632,logistic_regression,0.485,0.4475,0.4599,0.485,0.31
+2026-12-01 18:36:21,314632,random_forest,0.4842,0.436,0.4388,0.4842,0.34
+2026-12-01 18:36:21,314632,mlp,0.3474,0.306,0.281,0.3474,0.28

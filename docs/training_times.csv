@@ -1,0 +1,5 @@
+timestamp,train_rows,modelo,tiempo_entrenamiento_seg
+2026-12-01 18:09:48,735744,decision_tree,36.46
+2026-12-01 18:09:48,735744,logistic_regression,33.24
+2026-12-01 18:09:48,735744,random_forest,377.16
+2026-12-01 18:09:48,735744,mlp,188.08

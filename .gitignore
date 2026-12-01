@@ -223,8 +223,10 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Ignore large datasets and Spark temporary outputs
-data/
+/data/
 *.csv
+!docs/*.csv
 *.parquet
+!models/**/*.parquet
 *.libsvm
 *.zip
